@@ -17,10 +17,8 @@ A C++ based Digital Wallet Management System supporting regular and premium user
 - Search users
   
 - Show all users
-
-
+  
 ## Concepts Used
-
 
 - Classes and Objects.
 - Inheritance.
@@ -29,3 +27,4 @@ A C++ based Digital Wallet Management System supporting regular and premium user
 - Function Overriding
 - Operator Overloading
 - Dynamic Memory Allocation
+- general java concepts
